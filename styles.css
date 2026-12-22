@@ -16,3 +16,40 @@ p{
 li{
    margin: 10px;
 }
+
+h1 {
+    animation: fadeIn 2s ease-in;
+}
+
+/* Create the animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+nav a {
+    text-decoration: none;
+    color: darkblue;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: red;
+    font-size: 20px;
+}
+li {
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateX(10px);
+    color: darkblue;
+}
