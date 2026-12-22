@@ -1,27 +1,64 @@
 body {
-    background-color:lightblue;
+    background-color: #F5F5DC;
+    color: #374151;
     font-family: Arial, sans-serif;
-    margin:30px;
+    margin: 30px;
 }
-h1{
-    color: darkblue;
-    text-align: center;
- }
- h2{
-    color: darkgreen;
- }
-p{
-    font-size: 16px;
-}
-li{
-   margin: 10px;
+
+h1, h2, h3 {
+    color: #14532D;
 }
 
 h1 {
+    text-align: center;
     animation: fadeIn 2s ease-in;
 }
 
-/* Create the animation */
+p {
+    font-size: 16px;
+}
+
+nav {
+    text-align: center;
+    margin: 25px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #166534;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #86A789;
+    transform: translateY(-3px);
+}
+
+li {
+    margin: 10px;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateX(10px);
+    color: #166534;
+}
+
+article {
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+footer {
+    text-align: center;
+    color: #14532D;
+    margin-top: 40px;
+}
 
 @keyframes fadeIn {
     from {
@@ -33,23 +70,4 @@ h1 {
         opacity: 1;
         transform: translateY(0);
     }
-}
-nav a {
-    text-decoration: none;
-    color: darkblue;
-    margin: 10px;
-    transition: 0.3s;
-}
-
-nav a:hover {
-    color: red;
-    font-size: 20px;
-}
-li {
-    transition: 0.3s;
-}
-
-li:hover {
-    transform: translateX(10px);
-    color: darkblue;
 }
